@@ -1,0 +1,90 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1772818998826,
+      "tag": "20260306174318_amazing_the_leader",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1772819143065,
+      "tag": "20260306174543_early_leper_queen",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1772819658379,
+      "tag": "20260306175418_ambiguous_killer_shrike",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1772822040171,
+      "tag": "20260306183400_unique_franklin_richards",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1772829680532,
+      "tag": "20260306204120_flimsy_darwin",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1772830592169,
+      "tag": "20260306205632_left_pete_wisdom",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1772831301396,
+      "tag": "20260306210821_ancient_jackpot",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1772863594439,
+      "tag": "20260307060634_parched_gravity",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1772868279046,
+      "tag": "20260307072439_magenta_ken_ellis",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1772884800000,
+      "tag": "20260307114000_fixed_food_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1772883676006,
+      "tag": "20260307114116_lonely_nuke",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1772887873489,
+      "tag": "20260307125113_typical_bug",
+      "breakpoints": true
+    }
+  ]
+}
